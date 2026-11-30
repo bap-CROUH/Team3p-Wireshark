@@ -1,0 +1,17 @@
+# OS junk files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Microsoft Office temporary / lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# IDE & Cache directories
+__pycache__/
+.vscode/
+
+# Draft, temporary & backup files
+*.tmp
+*.bak
